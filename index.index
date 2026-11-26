@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The UX Review — Brutal Thoughts & Bold Ideas</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  
+  <header class="navbar-wrapper">
+    <nav class="navbar container">
+      <a href="#" class="logo">
+        The UX <span class="logo-orange">Review</span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#home">HOME</a></li>
+        <li class="star">★</li>
+        <li><a href="#articles">LATEST ARTICLES</a></li>
+        <li class="star">★</li>
+        <li><a href="#authors">AUTHORS</a></li>
+        <li class="star">★</li>
+        <li><a href="#community">COMMUNITY</a></li>
+      </ul>
+
+      <a href="#subscribe" class="btn-subscribe">SUBSCRIBE NOW</a>
+    </nav>
+  </header>
+
+ 
+  <section id="home" class="hero-section">
+    <!-- Decorative shapes -->
+    <div class="deco-shape shape-1"></div>
+    <div class="deco-shape shape-2"></div>
+    <div class="deco-shape shape-3"></div>
+
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <span class="badge-black-tilt">🔥 TRENDING NOW</span>
+
+        <h1 class="hero-heading">
+          <span class="txt-black">BRUTAL</span>
+          <span class="txt-red">THOUGHTS</span>
+          <span class="txt-blue">BOLD IDEAS</span>
+        </h1>
+
+        <div class="hero-card-desc">
+          <p>
+            Raw, unfiltered content about tech, design, and culture. No sugar-coating, no corporate nonsense, just pure truth.
+          </p>
+        </div>
+
+        <div class="hero-actions">
+          <a href="#articles" class="btn-brutal btn-dark">🚀 START READING</a>
+          <a href="#community" class="btn-brutal btn-light">▶ WATCH INTRO</a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <span class="tag-featured">FEATURED</span>
+        <div class="hero-frame">
+          <img src="images/hero.png" alt="Neubrutalism Hero Artwork" onerror="this.src='https://placehold.co/600x420/FF5E5B/000000?text=HERO+IMAGE'" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+ 
+  <section id="articles" class="articles-section">
+    <div class="container content-grid">
+      
+      <!-- Articles Column -->
+      <div class="articles-list">
+        <div class="articles-top-bar">
+          <h2>LATEST ARTICLES</h2>
+          <span class="badge-fresh">🔥 FRESH CONTENT</span>
+        </div>
+
+        <!-- Article 1 -->
+        <article class="article-box">
+          <div class="article-thumb">
+            <span class="thumb-tag bg-red">NEW</span>
+            <img src="images/article-1.png" alt="Why Your Website Needs More Edge" onerror="this.src='https://placehold.co/300x240/FFE500/000000?text=ARTICLE+1'" />
+          </div>
+          <div class="article-info">
+            <span class="pill-tag bg-yellow">TECH</span>
+            <h3 class="hover-red">Why Your Website Needs More Edge</h3>
+            <p>
+              Exploring the psychological impact of bold, unapologetic design choices on user engagement and brand perception in the modern digital landscape.
+            </p>
+            <div class="meta-row">
+              <span>👤 BY ALEX BRUTAL</span>
+              <span>📅 JAN 8, 2025</span>
+              <span>⏱️ 5 MIN READ</span>
+              <span class="heart">❤️ 127</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Article 2 -->
+        <article class="article-box">
+          <div class="article-thumb">
+            <span class="thumb-tag bg-blue">HOT</span>
+            <img src="images/article-2.png" alt="Typography That Screams" onerror="this.src='https://placehold.co/300x240/38B6FF/000000?text=ARTICLE+2'" />
+          </div>
+          <div class="article-info">
+            <span class="pill-tag bg-green">DESIGN</span>
+            <h3 class="hover-blue">Typography That Screams</h3>
+            <p>
+              How to choose and pair bold typography that commands attention, communicates authority, and breaks other design conventions.
+            </p>
+            <div class="meta-row">
+              <span>👤 BY ARNOLD REEVE</span>
+              <span>📅 JAN 6, 2025</span>
+              <span>⏱️ 7 MIN READ</span>
+              <span class="heart">❤️ 89</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Article 3 -->
+        <article class="article-box">
+          <div class="article-thumb">
+            <span class="thumb-tag bg-purple">VIRAL</span>
+            <img src="images/article-3.png" alt="The Anti-Minimalist Revolution" onerror="this.src='https://placehold.co/300x240/FF66C4/000000?text=ARTICLE+3'" />
+          </div>
+          <div class="article-info">
+            <span class="pill-tag bg-pink">CULTURE</span>
+            <h3 class="hover-purple">The Anti-Minimalist Revolution</h3>
+            <p>
+              Why maximalism and brutalist elements are making a massive comeback as rebellion against sterile, cookie-cutter web design.
+            </p>
+            <div class="meta-row">
+              <span>👤 BY MIKE EDGE</span>
+              <span>📅 JAN 4, 2025</span>
+              <span>⏱️ 4 MIN READ</span>
+              <span class="heart">❤️ 203</span>
+            </div>
+          </div>
+        </article>
+
+        <div class="center-btn">
+          <button class="btn-brutal btn-dark">+ LOAD MORE ARTICLES</button>
+        </div>
+      </div>
+
+      <!-- Sticky Sidebar -->
+      <aside class="sidebar">
+        <!-- Trending Widget -->
+        <div class="widget-box">
+          <h3>TRENDING NOW</h3>
+          <ul class="trending-items">
+            <li>
+              <span class="rank-num c-red">01</span>
+              <div>
+                <h4>The Death of Minimalism</h4>
+                <span>12.5K reads • 🔥 Trending</span>
+              </div>
+            </li>
+            <li>
+              <span class="rank-num c-blue">02</span>
+              <div>
+                <h4>Chaos as a Design System</h4>
+                <span>8.2K reads • ⚡ Rising</span>
+              </div>
+            </li>
+            <li>
+              <span class="rank-num c-purple">03</span>
+              <div>
+                <h4>Digital Rebellion 2025</h4>
+                <span>6.7K reads • 💥 Hot</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Categories Widget -->
+        <div class="widget-box">
+          <h3>CATEGORIES</h3>
+          <div class="category-list">
+            <a href="#" class="cat-link bg-yellow">TECH (24)</a>
+            <a href="#" class="cat-link bg-green">DESIGN (18)</a>
+            <a href="#" class="cat-link bg-pink">CULTURE (15)</a>
+            <a href="#" class="cat-link bg-blue">OPINION (12)</a>
+            <a href="#" class="cat-link bg-purple">TUTORIALS (9)</a>
+          </div>
+        </div>
+      </aside>
+
+    </div>
+  </section>
+
+ 
+  <section id="authors" class="authors-section">
+    <div class="deco-shape shape-4"></div>
+    <div class="container">
+      <div class="section-heading-center">
+        <h2>MEET THE AUTHORS</h2>
+        <p>The rebels behind the brutal truth</p>
+        <div class="divider-bar"></div>
+      </div>
+
+      <div class="authors-grid">
+        <!-- Author 1 -->
+        <div class="author-box bg-cream">
+          <span class="author-tag bg-red">FOUNDER</span>
+          <img src="images/author-1.png" alt="Alex Brutal" onerror="this.src='https://placehold.co/120x120/000000/FFFFFF?text=ALEX'" />
+          <h3>ALEX BRUTAL</h3>
+          <span class="author-subtitle">Tech Critic & Design Rebel</span>
+          <p>
+            Destroying conventional wisdom one article at a time. 10+ years fighting boring interfaces.
+          </p>
+          <div class="author-socials">
+            <a href="#">𝕏</a>
+            <a href="#">in</a>
+            <a href="#">📷</a>
+          </div>
+        </div>
+
+        <!-- Author 2 -->
+        <div class="author-box bg-mint">
+          <span class="author-tag bg-blue">LEAD</span>
+          <img src="images/author-2.png" alt="Arnold Reeve" onerror="this.src='https://placehold.co/120x120/000000/FFFFFF?text=ARNOLD'" />
+          <h3>ARNOLD REEVE</h3>
+          <span class="author-subtitle">UX Anarchist & Visual Provocateur</span>
+          <p>
+            Challenging design norms and creating memorable experiences that actually matter.
+          </p>
+          <div class="author-socials">
+            <a href="#">𝕏</a>
+            <a href="#">in</a>
+            <a href="#">📷</a>
+          </div>
+        </div>
+
+        <!-- Author 3 -->
+        <div class="author-box bg-lavender">
+          <span class="author-tag bg-purple">VIRAL</span>
+          <img src="images/author-3.png" alt="Mike Edge" onerror="this.src='https://placehold.co/120x120/000000/FFFFFF?text=MIKE'" />
+          <h3>MIKE EDGE</h3>
+          <span class="author-subtitle">Cultural Commentator & Trend Destroyer</span>
+          <p>
+            Dissecting digital culture and exposing the truth behind viral tech trends.
+          </p>
+          <div class="author-socials">
+            <a href="#">𝕏</a>
+            <a href="#">in</a>
+            <a href="#">📷</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+ 
+  <section id="community" class="community-section">
+    <div class="container">
+      <div class="section-heading-center">
+        <h2>JOIN THE REBELLION</h2>
+        <p>Where rebels gather to change the digital world</p>
+        <div class="divider-bar"></div>
+      </div>
+
+      <div class="community-grid">
+        <div class="community-left">
+          <h3>BECOME PART OF SOMETHING BIGGER</h3>
+          <div class="community-intro-card">
+            <p>
+              Join thousands of designers, developers, and digital rebels who refuse to settle for mediocrity. Share your ideas, challenge conventions, and build the future of the web.
+            </p>
+          </div>
+
+          <ul class="community-features">
+            <li><span class="feat-icon bg-red">✓</span> Weekly brutal design challenges with real prizes</li>
+            <li><span class="feat-icon bg-blue">💬</span> Exclusive Discord community with industry rebels</li>
+            <li><span class="feat-icon bg-purple">⭐</span> Early access to new articles, templates, and tools</li>
+            <li><span class="feat-icon bg-green">✏️</span> Contribute your own brutal thoughts and get featured</li>
+          </ul>
+
+          <a href="#subscribe" class="btn-brutal btn-dark">🚀 JOIN DISCORD COMMUNITY</a>
+        </div>
+
+        <div class="community-right">
+          <h3>WHAT REBELS ARE SAYING</h3>
+
+          <div class="review-card bg-pink-soft">
+            <p>"Finally, a design community that doesn't worship boring minimalism. The UX Review changed how I approach every project!"</p>
+            <div class="reviewer">
+              <img src="images/avatar-1.png" alt="Mark T." onerror="this.src='https://placehold.co/50x50/000000/FFFFFF?text=M'" />
+              <div>
+                <strong>Mark T.</strong>
+                <span>Senior UI Designer at Meta</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="review-card bg-blue-soft">
+            <p>"The brutal honesty here is refreshing. No fluff, just actionable insights that actually make my designs stand out."</p>
+            <div class="reviewer">
+              <img src="images/avatar-2.png" alt="ALEX M." onerror="this.src='https://placehold.co/50x50/000000/FFFFFF?text=A'" />
+              <div>
+                <strong>ALEX M.</strong>
+                <span>Creative Director at Studio</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="review-card bg-purple-soft">
+            <p>"Joined 6 months ago and my portfolio completely transformed. Got 3 job offers within weeks of applying brutal principles!"</p>
+            <div class="reviewer">
+              <img src="images/avatar-3.png" alt="James K." onerror="this.src='https://placehold.co/50x50/000000/FFFFFF?text=J'" />
+              <div>
+                <strong>James K.</strong>
+                <span>Frontend Developer</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+ 
+  <footer id="subscribe" class="site-footer">
+    <div class="container footer-top">
+      <div class="footer-col-brand">
+        <div class="footer-brand-title">
+          <span class="pen-box">✒️</span> THE UX REVIEW
+        </div>
+        <p>
+          Raw, unfiltered thoughts on tech, design, and digital culture. No compromise, no corporate speak, just brutal truth that matters.
+        </p>
+      </div>
+
+      <div class="footer-col-links">
+        <h4>CATEGORIES</h4>
+        <ul>
+          <li><a href="#">TECH</a></li>
+          <li><a href="#">DESIGN</a></li>
+          <li><a href="#">CULTURE</a></li>
+          <li><a href="#">OPINION</a></li>
+          <li><a href="#">TUTORIALS</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col-news">
+        <h4>NEWSLETTER</h4>
+        <p>Get brutal insights delivered weekly. No spam, just pure value.</p>
+        <form class="subscribe-box" onsubmit="event.preventDefault(); alert('Welcome to the rebellion! 🔥');">
+          <input type="email" placeholder="YOUR.EMAIL@EXAMPLE.COM" required />
+          <button type="submit">SUBSCRIBE</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© 2025 THE UX REVIEW. ALL RIGHTS RESERVED. STAY BRUTAL.</p>
+      <div class="footer-legal">
+        <a href="#">PRIVACY POLICY</a>
+        <a href="#">TERMS OF USE</a>
+        <a href="#">COOKIE POLICY</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
